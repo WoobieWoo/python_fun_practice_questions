@@ -27,7 +27,7 @@ def run(module_name):
     bad = [t.id().split(" ")[0].split(".")[-1] for t, _ in result.failures + result.errors]
     return total, sorted(set(bad))
 
-
+# This is a comment 
 def main():
     verbose = "-v" in sys.argv[1:]
     grand_total = grand_passed = 0
