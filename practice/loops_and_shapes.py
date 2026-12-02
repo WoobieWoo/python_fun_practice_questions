@@ -29,7 +29,15 @@ def count_items(items: list) -> int:
     Example:
         count_items(['a', 'b', 'c']) -> 3
     """
-    pass
+    if items == [] :
+        return 0
+    
+    elif len(items)>0:
+        count = 0 
+        for i in range(len(items)):
+            count += 1
+
+        return count
 
 
 def sum_numbers(numbers: List[float]) -> float:
@@ -38,7 +46,11 @@ def sum_numbers(numbers: List[float]) -> float:
     Example:
         sum_numbers([1, 2, 3, 4, 5]) -> 15
     """
-    pass
+    if numbers == []:
+        return 0
+    
+    elif len(numbers)>0:
+        return sum(numbers)
 
 
 def find_largest(numbers: List[float]) -> float:
@@ -47,7 +59,18 @@ def find_largest(numbers: List[float]) -> float:
     Example:
         find_largest([1, 5, 3, 9, 2]) -> 9
     """
-    pass
+    largest = 0
+    if numbers[0] < 0:
+            largest = numbers[0]
+    else:
+        largest = 0
+
+    for num in numbers:
+        if num > largest:
+            largest = num
+
+    return largest
+
 
 
 def count_even_numbers(numbers: List[int]) -> int:
@@ -56,7 +79,18 @@ def count_even_numbers(numbers: List[int]) -> int:
     Example:
         count_even_numbers([1, 2, 3, 4, 5, 6]) -> 3
     """
-    pass
+    count = 0
+    for num in numbers:
+        if num < 0: 
+            continue 
+
+        elif num == 0 or num%2 == 0:
+            count = count + 1
+
+        else:
+            continue
+
+    return count
 
 
 def sum_digits(number: int) -> int:
@@ -65,7 +99,11 @@ def sum_digits(number: int) -> int:
     Example:
         sum_digits(123) -> 6
     """
-    pass
+    strdigit = str(number)
+    sum = 0
+    for char in strdigit:
+        sum = sum + int(char)
+    
 
 
 def count_vowels(string: str) -> int:
@@ -74,7 +112,12 @@ def count_vowels(string: str) -> int:
     Example:
         count_vowels("hello world") -> 3
     """
-    pass
+    count = 0
+    vowels = 'aeiouAEIOU'
+    for char in string:
+        if char in vowels:
+            count += 1
+    return count
 
 
 def multiply_list_elements(numbers: List[float]) -> float:
@@ -85,7 +128,12 @@ def multiply_list_elements(numbers: List[float]) -> float:
     Example:
         multiply_list_elements([1, 2, 3, 4]) -> 24
     """
-    pass
+    multiple = 1 
+    for number in numbers:
+        multiple = multiple*number
+
+    return multiple
+    
 
 
 # ---------------------------------------------------------------------------
